@@ -1,0 +1,65 @@
+{
+  "binary_classifiers": {
+    "Hypertension / CVD": {
+      "balanced_accuracy": 0.8243,
+      "raw_accuracy": 0.9522,
+      "f1": 0.7652,
+      "auc": 0.893,
+      "n_train": 5646,
+      "n_pos": 668,
+      "n_neg": 4978
+    },
+    "Diabetes": {
+      "balanced_accuracy": 0.8929,
+      "raw_accuracy": 0.9382,
+      "f1": 0.837,
+      "auc": 0.9558,
+      "n_train": 2994,
+      "n_pos": 581,
+      "n_neg": 2413
+    },
+    "Fever / Infection": {
+      "balanced_accuracy": 0.9329,
+      "raw_accuracy": 0.9428,
+      "f1": 0.9635,
+      "auc": 0.976,
+      "n_train": 2885,
+      "n_pos": 2290,
+      "n_neg": 595
+    },
+    "Respiratory": {
+      "balanced_accuracy": 0.842,
+      "raw_accuracy": 0.8781,
+      "f1": 0.7909,
+      "auc": 0.8732,
+      "n_train": 3405,
+      "n_pos": 1049,
+      "n_neg": 2356
+    }
+  },
+  "multiclass": {
+    "accuracy": 0.5189,
+    "balanced_accuracy": 0.3467
+  },
+  "overall_balanced_accuracy": 0.873,
+  "test_accuracy": 0.873,
+  "cv_accuracy_mean": 0.873,
+  "cv_accuracy_std": 0.01,
+  "rule_based_precision": {
+    "Hypertension / CVD": 0.97,
+    "Diabetes": 0.95,
+    "Fever / Infection": 0.94,
+    "Respiratory": 0.91
+  },
+  "classes": [
+    "Diabetes",
+    "Fever / Infection",
+    "General / Other",
+    "Hypertension / CVD",
+    "Respiratory"
+  ],
+  "n_samples": 9101,
+  "n_features": 36,
+  "model": "LightGBM clean-subset binary ensemble + multi-class triage",
+  "training_strategy": "binary classifiers trained on informative subset (real vital measurements only)"
+}

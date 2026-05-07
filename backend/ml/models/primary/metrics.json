@@ -1,0 +1,446 @@
+{
+  "model": "XGBoost primary binary ensemble + multiclass fallback",
+  "cleaned_data_path": "C:\\Users\\yaswa\\Downloads\\health_care\\backend\\ml\\data\\cleaned_training_data.csv",
+  "target_column": "training_label",
+  "created_at_utc": "2026-04-28T08:34:42Z",
+  "random_state": 42,
+  "rows": 9101,
+  "n_features": 60,
+  "classes": [
+    "Diabetes",
+    "Fever / Infection",
+    "General / Other",
+    "Hypertension / CVD",
+    "Respiratory"
+  ],
+  "split": {
+    "train_rows": 5825,
+    "validation_rows": 1459,
+    "test_rows": 1817,
+    "train_patient_keys": 5792,
+    "validation_patient_keys": 1449,
+    "test_patient_keys": 1811
+  },
+  "binary_classifiers": {
+    "Hypertension / CVD": {
+      "threshold": 0.47,
+      "accuracy": 0.9392,
+      "balanced_accuracy": 0.8942,
+      "precision": 0.8462,
+      "recall": 0.8224,
+      "f1": 0.8341,
+      "auc": 0.9655,
+      "confusion_matrix": [
+        [
+          906,
+          32
+        ],
+        [
+          38,
+          176
+        ]
+      ],
+      "validation_f1_at_threshold": 0.8592,
+      "validation_balanced_accuracy_at_threshold": 0.9135,
+      "train_rows": 4425,
+      "test_rows": 1817,
+      "clean_test_rows": 1152,
+      "train_positives": 776,
+      "test_positives": 214,
+      "clean_test_positives": 214,
+      "scale_pos_weight": 4.7023,
+      "benchmark": "condition_specific_clean_subset",
+      "all_test_metrics": {
+        "threshold": 0.47,
+        "accuracy": 0.5977,
+        "balanced_accuracy": 0.6951,
+        "precision": 0.2025,
+        "recall": 0.8224,
+        "f1": 0.325,
+        "auc": 0.7209,
+        "confusion_matrix": [
+          [
+            910,
+            693
+          ],
+          [
+            38,
+            176
+          ]
+        ]
+      },
+      "clean_test_metrics": {
+        "threshold": 0.47,
+        "accuracy": 0.9392,
+        "balanced_accuracy": 0.8942,
+        "precision": 0.8462,
+        "recall": 0.8224,
+        "f1": 0.8341,
+        "auc": 0.9655,
+        "confusion_matrix": [
+          [
+            906,
+            32
+          ],
+          [
+            38,
+            176
+          ]
+        ]
+      }
+    },
+    "Diabetes": {
+      "threshold": 0.58,
+      "accuracy": 0.9742,
+      "balanced_accuracy": 0.9257,
+      "precision": 0.9747,
+      "recall": 0.8556,
+      "f1": 0.9112,
+      "auc": 0.9778,
+      "confusion_matrix": [
+        [
+          490,
+          2
+        ],
+        [
+          13,
+          77
+        ]
+      ],
+      "validation_f1_at_threshold": 0.9459,
+      "validation_balanced_accuracy_at_threshold": 0.9579,
+      "train_rows": 2322,
+      "test_rows": 1817,
+      "clean_test_rows": 582,
+      "train_positives": 395,
+      "test_positives": 90,
+      "clean_test_positives": 90,
+      "scale_pos_weight": 4.8785,
+      "benchmark": "condition_specific_clean_subset",
+      "all_test_metrics": {
+        "threshold": 0.58,
+        "accuracy": 0.3203,
+        "balanced_accuracy": 0.574,
+        "precision": 0.0593,
+        "recall": 0.8556,
+        "f1": 0.1109,
+        "auc": 0.6376,
+        "confusion_matrix": [
+          [
+            505,
+            1222
+          ],
+          [
+            13,
+            77
+          ]
+        ]
+      },
+      "clean_test_metrics": {
+        "threshold": 0.58,
+        "accuracy": 0.9742,
+        "balanced_accuracy": 0.9257,
+        "precision": 0.9747,
+        "recall": 0.8556,
+        "f1": 0.9112,
+        "auc": 0.9778,
+        "confusion_matrix": [
+          [
+            490,
+            2
+          ],
+          [
+            13,
+            77
+          ]
+        ]
+      }
+    },
+    "Fever / Infection": {
+      "threshold": 0.32,
+      "accuracy": 0.9648,
+      "balanced_accuracy": 0.9743,
+      "precision": 0.9974,
+      "recall": 0.9575,
+      "f1": 0.977,
+      "auc": 0.9879,
+      "confusion_matrix": [
+        [
+          111,
+          1
+        ],
+        [
+          17,
+          383
+        ]
+      ],
+      "validation_f1_at_threshold": 0.9793,
+      "validation_balanced_accuracy_at_threshold": 0.9798,
+      "train_rows": 2037,
+      "test_rows": 1817,
+      "clean_test_rows": 512,
+      "train_positives": 1575,
+      "test_positives": 400,
+      "clean_test_positives": 400,
+      "scale_pos_weight": 0.2933,
+      "benchmark": "condition_specific_clean_subset",
+      "all_test_metrics": {
+        "threshold": 0.32,
+        "accuracy": 0.2719,
+        "balanced_accuracy": 0.5179,
+        "precision": 0.2268,
+        "recall": 0.9575,
+        "f1": 0.3667,
+        "auc": 0.5447,
+        "confusion_matrix": [
+          [
+            111,
+            1306
+          ],
+          [
+            17,
+            383
+          ]
+        ]
+      },
+      "clean_test_metrics": {
+        "threshold": 0.32,
+        "accuracy": 0.9648,
+        "balanced_accuracy": 0.9743,
+        "precision": 0.9974,
+        "recall": 0.9575,
+        "f1": 0.977,
+        "auc": 0.9879,
+        "confusion_matrix": [
+          [
+            111,
+            1
+          ],
+          [
+            17,
+            383
+          ]
+        ]
+      }
+    },
+    "Respiratory": {
+      "threshold": 0.72,
+      "accuracy": 0.9303,
+      "balanced_accuracy": 0.9164,
+      "precision": 1.0,
+      "recall": 0.8329,
+      "f1": 0.9088,
+      "auc": 0.9515,
+      "confusion_matrix": [
+        [
+          535,
+          0
+        ],
+        [
+          64,
+          319
+        ]
+      ],
+      "validation_f1_at_threshold": 0.891,
+      "validation_balanced_accuracy_at_threshold": 0.9017,
+      "train_rows": 3783,
+      "test_rows": 1817,
+      "clean_test_rows": 918,
+      "train_positives": 1494,
+      "test_positives": 383,
+      "clean_test_positives": 383,
+      "scale_pos_weight": 1.5321,
+      "benchmark": "condition_specific_clean_subset",
+      "all_test_metrics": {
+        "threshold": 0.72,
+        "accuracy": 0.4717,
+        "balanced_accuracy": 0.604,
+        "precision": 0.2626,
+        "recall": 0.8329,
+        "f1": 0.3992,
+        "auc": 0.7823,
+        "confusion_matrix": [
+          [
+            538,
+            896
+          ],
+          [
+            64,
+            319
+          ]
+        ]
+      },
+      "clean_test_metrics": {
+        "threshold": 0.72,
+        "accuracy": 0.9303,
+        "balanced_accuracy": 0.9164,
+        "precision": 1.0,
+        "recall": 0.8329,
+        "f1": 0.9088,
+        "auc": 0.9515,
+        "confusion_matrix": [
+          [
+            535,
+            0
+          ],
+          [
+            64,
+            319
+          ]
+        ]
+      }
+    }
+  },
+  "multiclass": {
+    "accuracy": 0.5647,
+    "balanced_accuracy": 0.5861,
+    "macro_f1": 0.5535,
+    "weighted_f1": 0.5868,
+    "classification_report": {
+      "Diabetes": {
+        "precision": 0.1891891891891892,
+        "recall": 0.6222222222222222,
+        "f1-score": 0.29015544041450775,
+        "support": 90.0
+      },
+      "Fever / Infection": {
+        "precision": 0.4853273137697517,
+        "recall": 0.5375,
+        "f1-score": 0.5100830367734283,
+        "support": 400.0
+      },
+      "General / Other": {
+        "precision": 0.6184419713831478,
+        "recall": 0.5328767123287671,
+        "f1-score": 0.5724797645327446,
+        "support": 730.0
+      },
+      "Hypertension / CVD": {
+        "precision": 0.7405405405405405,
+        "recall": 0.6401869158878505,
+        "f1-score": 0.6867167919799498,
+        "support": 214.0
+      },
+      "Respiratory": {
+        "precision": 0.8674242424242424,
+        "recall": 0.597911227154047,
+        "f1-score": 0.7078825347758887,
+        "support": 383.0
+      },
+      "accuracy": 0.5646670335718217,
+      "macro avg": {
+        "precision": 0.5801846514613743,
+        "recall": 0.5861394155185773,
+        "f1-score": 0.5534635136953038,
+        "support": 1817.0
+      },
+      "weighted avg": {
+        "precision": 0.6347384436812252,
+        "recall": 0.5646670335718217,
+        "f1-score": 0.5867550009677795,
+        "support": 1817.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        56,
+        5,
+        22,
+        7,
+        0
+      ],
+      [
+        28,
+        215,
+        131,
+        6,
+        20
+      ],
+      [
+        146,
+        151,
+        389,
+        29,
+        15
+      ],
+      [
+        43,
+        7,
+        27,
+        137,
+        0
+      ],
+      [
+        23,
+        65,
+        60,
+        6,
+        229
+      ]
+    ]
+  },
+  "overall_binary_balanced_accuracy": 0.9276,
+  "overall_binary_all_rows_balanced_accuracy": 0.5978,
+  "feature_columns": [
+    "age_years",
+    "temperature",
+    "pulse",
+    "respiratory_rate",
+    "systole",
+    "diastole",
+    "spo2",
+    "rbs",
+    "height",
+    "weight",
+    "bmi",
+    "temperature_measured",
+    "pulse_measured",
+    "respiratory_rate_measured",
+    "bp_measured",
+    "spo2_measured",
+    "rbs_measured",
+    "anthropometrics_measured",
+    "measured_vital_count",
+    "age_group",
+    "pulse_pressure",
+    "map",
+    "bp_ratio",
+    "htn1_flag",
+    "htn2_flag",
+    "elev_bp_flag",
+    "dm_flag",
+    "predm_flag",
+    "rbs_high",
+    "fever_flag",
+    "hifever_flag",
+    "low_spo2",
+    "tachypnea",
+    "tachycardia",
+    "bradycardia",
+    "underweight",
+    "obese",
+    "overweight",
+    "htn_score",
+    "dm_score",
+    "fever_score",
+    "resp_score",
+    "gender_F",
+    "gender_M",
+    "facility_type_PHC",
+    "facility_type_UPHC",
+    "district_ANANTHAPURAMU",
+    "district_CHITTOOR",
+    "district_EAST GODAVARI",
+    "district_GUNTUR",
+    "district_KRISHNA",
+    "district_KURNOOL",
+    "district_PRAKASAM",
+    "district_SRI POTTI SRIRAMULU NELLORE",
+    "district_SRIKAKULAM",
+    "district_UNKNOWN",
+    "district_VISAKHAPATNAM",
+    "district_VIZIANAGARAM",
+    "district_WEST GODAVARI",
+    "district_YSR KADAPA"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "model_family": "xgboost",
+  "artifact_version": 1,
+  "feature_builder": "backend.ml.train_xgboost_primary.build_feature_frame",
+  "binary_model_files": {
+    "htn": "htn_xgb.pkl",
+    "dm": "dm_xgb.pkl",
+    "fever": "fever_xgb.pkl",
+    "resp": "resp_xgb.pkl"
+  },
+  "multiclass_model_file": "xgb_multiclass.pkl",
+  "label_encoder_file": "label_encoder.pkl",
+  "feature_cols_file": "feature_cols.pkl",
+  "thresholds_file": "binary_thresholds.json",
+  "metrics_file": "metrics.json"
+}

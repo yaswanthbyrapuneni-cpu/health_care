@@ -1,0 +1,28 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+
+frontend/node_modules/
+frontend/dist/
+
+*.db
+uploads/
+
+.env
+.env.*
+!.env.example
+
+*.log
+
+Dataset for Disease Tracking.xlsx
+
+Dataset for Disease Tracking.xlsx
+
+backend/ml/data/cleaned_training_data.csv
+
+# ML model binaries
+backend/ml/models/*.pkl
+backend/ml/models/primary/
+backend/ml/models/archive/

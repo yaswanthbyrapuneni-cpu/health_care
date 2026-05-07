@@ -1,0 +1,116 @@
+{
+  "input_path": "C:\\Users\\yaswa\\Downloads\\health_care\\Dataset for Disease Tracking.xlsx",
+  "sheet_name": "Worksheet",
+  "raw_rows": 10045,
+  "duplicate_op_id_rows_removed": 0,
+  "rows_before_label_filter": 10045,
+  "rows_after_label_filter": 9101,
+  "rows_dropped_missing_label": 944,
+  "raw_missing_or_zero_counts": {
+    "temperature": {
+      "missing": 729,
+      "zero": 20
+    },
+    "pulse": {
+      "missing": 729,
+      "zero": 19
+    },
+    "respiratory_rate": {
+      "missing": 729,
+      "zero": 21
+    },
+    "systole": {
+      "missing": 729,
+      "zero": 64
+    },
+    "diastole": {
+      "missing": 729,
+      "zero": 70
+    },
+    "spo2": {
+      "missing": 729,
+      "zero": 3490
+    },
+    "rbs": {
+      "missing": 729,
+      "zero": 5860
+    },
+    "height": {
+      "missing": 729,
+      "zero": 0
+    },
+    "weight": {
+      "missing": 729,
+      "zero": 0
+    },
+    "bmi": {
+      "missing": 729,
+      "zero": 0
+    }
+  },
+  "placeholder_counts": {
+    "temperature_98_0": 4964,
+    "bp_120_80": 2595,
+    "respiratory_rate_18": 1997,
+    "spo2_99_or_100": 3232
+  },
+  "clean_missing_counts": {
+    "temperature": 5037,
+    "pulse": 165,
+    "respiratory_rate": 2156,
+    "systole": 2739,
+    "diastole": 2760,
+    "spo2": 6617,
+    "rbs": 5814,
+    "height": 220,
+    "weight": 124,
+    "bmi": 255
+  },
+  "measured_vital_count_distribution": {
+    "4": 3042,
+    "5": 2785,
+    "6": 1400,
+    "3": 1261,
+    "7": 333,
+    "2": 141,
+    "0": 122,
+    "1": 17
+  },
+  "disease_distribution": {
+    "General / Other": 4513,
+    "Fever / Infection": 2290,
+    "Respiratory": 1049,
+    "Hypertension / CVD": 668,
+    "Diabetes": 581
+  },
+  "training_label_distribution": {
+    "General / Other": 3774,
+    "Fever / Infection": 1975,
+    "Respiratory": 1877,
+    "Hypertension / CVD": 990,
+    "Diabetes": 485
+  },
+  "training_label_source_distribution": {
+    "complaint": 7259,
+    "clinical_respiratory": 988,
+    "clinical_hypertension": 575,
+    "clinical_fever": 224,
+    "clinical_diabetes": 55
+  },
+  "clinical_label_overrides": 1842,
+  "gender_distribution": {
+    "F": 4678,
+    "M": 4423
+  },
+  "facility_type_distribution": {
+    "PHC": 6129,
+    "UPHC": 2972
+  },
+  "district_count": 13,
+  "patient_key_count": 9052,
+  "visit_date_min": "2022-08-29",
+  "visit_date_max": "2026-04-03",
+  "created_at_utc": "2026-04-28T08:21:19Z",
+  "cleaned_data_path": "C:\\Users\\yaswa\\Downloads\\health_care\\backend\\ml\\data\\cleaned_training_data.csv",
+  "report_path": "C:\\Users\\yaswa\\Downloads\\health_care\\backend\\ml\\data\\data_quality_report.json"
+}

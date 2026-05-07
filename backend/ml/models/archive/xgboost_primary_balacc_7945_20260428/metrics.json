@@ -1,0 +1,281 @@
+{
+  "model": "XGBoost primary binary ensemble + multiclass fallback",
+  "cleaned_data_path": "C:\\Users\\yaswa\\Downloads\\health_care\\backend\\ml\\data\\cleaned_training_data.csv",
+  "target_column": "training_label",
+  "created_at_utc": "2026-04-28T08:21:47Z",
+  "random_state": 42,
+  "rows": 9101,
+  "n_features": 60,
+  "classes": [
+    "Diabetes",
+    "Fever / Infection",
+    "General / Other",
+    "Hypertension / CVD",
+    "Respiratory"
+  ],
+  "split": {
+    "train_rows": 5825,
+    "validation_rows": 1459,
+    "test_rows": 1817,
+    "train_patient_keys": 5792,
+    "validation_patient_keys": 1449,
+    "test_patient_keys": 1811
+  },
+  "binary_classifiers": {
+    "Hypertension / CVD": {
+      "threshold": 0.39,
+      "accuracy": 0.8701,
+      "balanced_accuracy": 0.8596,
+      "precision": 0.4714,
+      "recall": 0.8458,
+      "f1": 0.6054,
+      "auc": 0.9387,
+      "confusion_matrix": [
+        [
+          1400,
+          203
+        ],
+        [
+          33,
+          181
+        ]
+      ],
+      "validation_f1_at_threshold": 0.5695,
+      "validation_balanced_accuracy_at_threshold": 0.8772,
+      "train_rows": 7284,
+      "test_rows": 1817,
+      "train_positives": 776,
+      "test_positives": 214,
+      "scale_pos_weight": 8.3866
+    },
+    "Diabetes": {
+      "threshold": 0.31,
+      "accuracy": 0.7419,
+      "balanced_accuracy": 0.7958,
+      "precision": 0.1445,
+      "recall": 0.8556,
+      "f1": 0.2472,
+      "auc": 0.8694,
+      "confusion_matrix": [
+        [
+          1271,
+          456
+        ],
+        [
+          13,
+          77
+        ]
+      ],
+      "validation_f1_at_threshold": 0.2571,
+      "validation_balanced_accuracy_at_threshold": 0.7876,
+      "train_rows": 7284,
+      "test_rows": 1817,
+      "train_positives": 395,
+      "test_positives": 90,
+      "scale_pos_weight": 17.4405
+    },
+    "Fever / Infection": {
+      "threshold": 0.49,
+      "accuracy": 0.7166,
+      "balanced_accuracy": 0.7295,
+      "precision": 0.4198,
+      "recall": 0.7525,
+      "f1": 0.5389,
+      "auc": 0.8066,
+      "confusion_matrix": [
+        [
+          1001,
+          416
+        ],
+        [
+          99,
+          301
+        ]
+      ],
+      "validation_f1_at_threshold": 0.4828,
+      "validation_balanced_accuracy_at_threshold": 0.6784,
+      "train_rows": 7284,
+      "test_rows": 1817,
+      "train_positives": 1575,
+      "test_positives": 400,
+      "scale_pos_weight": 3.6248
+    },
+    "Respiratory": {
+      "threshold": 0.48,
+      "accuracy": 0.8635,
+      "balanced_accuracy": 0.793,
+      "precision": 0.6781,
+      "recall": 0.671,
+      "f1": 0.6745,
+      "auc": 0.8647,
+      "confusion_matrix": [
+        [
+          1312,
+          122
+        ],
+        [
+          126,
+          257
+        ]
+      ],
+      "validation_f1_at_threshold": 0.6438,
+      "validation_balanced_accuracy_at_threshold": 0.7705,
+      "train_rows": 7284,
+      "test_rows": 1817,
+      "train_positives": 1494,
+      "test_positives": 383,
+      "scale_pos_weight": 3.8755
+    }
+  },
+  "multiclass": {
+    "accuracy": 0.5647,
+    "balanced_accuracy": 0.5861,
+    "macro_f1": 0.5535,
+    "weighted_f1": 0.5868,
+    "classification_report": {
+      "Diabetes": {
+        "precision": 0.1891891891891892,
+        "recall": 0.6222222222222222,
+        "f1-score": 0.29015544041450775,
+        "support": 90.0
+      },
+      "Fever / Infection": {
+        "precision": 0.4853273137697517,
+        "recall": 0.5375,
+        "f1-score": 0.5100830367734283,
+        "support": 400.0
+      },
+      "General / Other": {
+        "precision": 0.6184419713831478,
+        "recall": 0.5328767123287671,
+        "f1-score": 0.5724797645327446,
+        "support": 730.0
+      },
+      "Hypertension / CVD": {
+        "precision": 0.7405405405405405,
+        "recall": 0.6401869158878505,
+        "f1-score": 0.6867167919799498,
+        "support": 214.0
+      },
+      "Respiratory": {
+        "precision": 0.8674242424242424,
+        "recall": 0.597911227154047,
+        "f1-score": 0.7078825347758887,
+        "support": 383.0
+      },
+      "accuracy": 0.5646670335718217,
+      "macro avg": {
+        "precision": 0.5801846514613743,
+        "recall": 0.5861394155185773,
+        "f1-score": 0.5534635136953038,
+        "support": 1817.0
+      },
+      "weighted avg": {
+        "precision": 0.6347384436812252,
+        "recall": 0.5646670335718217,
+        "f1-score": 0.5867550009677795,
+        "support": 1817.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        56,
+        5,
+        22,
+        7,
+        0
+      ],
+      [
+        28,
+        215,
+        131,
+        6,
+        20
+      ],
+      [
+        146,
+        151,
+        389,
+        29,
+        15
+      ],
+      [
+        43,
+        7,
+        27,
+        137,
+        0
+      ],
+      [
+        23,
+        65,
+        60,
+        6,
+        229
+      ]
+    ]
+  },
+  "overall_binary_balanced_accuracy": 0.7945,
+  "feature_columns": [
+    "age_years",
+    "temperature",
+    "pulse",
+    "respiratory_rate",
+    "systole",
+    "diastole",
+    "spo2",
+    "rbs",
+    "height",
+    "weight",
+    "bmi",
+    "temperature_measured",
+    "pulse_measured",
+    "respiratory_rate_measured",
+    "bp_measured",
+    "spo2_measured",
+    "rbs_measured",
+    "anthropometrics_measured",
+    "measured_vital_count",
+    "age_group",
+    "pulse_pressure",
+    "map",
+    "bp_ratio",
+    "htn1_flag",
+    "htn2_flag",
+    "elev_bp_flag",
+    "dm_flag",
+    "predm_flag",
+    "rbs_high",
+    "fever_flag",
+    "hifever_flag",
+    "low_spo2",
+    "tachypnea",
+    "tachycardia",
+    "bradycardia",
+    "underweight",
+    "obese",
+    "overweight",
+    "htn_score",
+    "dm_score",
+    "fever_score",
+    "resp_score",
+    "gender_F",
+    "gender_M",
+    "facility_type_PHC",
+    "facility_type_UPHC",
+    "district_ANANTHAPURAMU",
+    "district_CHITTOOR",
+    "district_EAST GODAVARI",
+    "district_GUNTUR",
+    "district_KRISHNA",
+    "district_KURNOOL",
+    "district_PRAKASAM",
+    "district_SRI POTTI SRIRAMULU NELLORE",
+    "district_SRIKAKULAM",
+    "district_UNKNOWN",
+    "district_VISAKHAPATNAM",
+    "district_VIZIANAGARAM",
+    "district_WEST GODAVARI",
+    "district_YSR KADAPA"
+  ]
+}
